@@ -25,5 +25,6 @@ public class Assignment21 {
             num=num/10;
         }
         System.out.println("reverse number: "+b);
+        sc.close();
     }
 }

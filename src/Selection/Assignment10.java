@@ -24,5 +24,6 @@ public class Assignment10 {
         } else {
             System.out.println("invalid uid/password");
         }
+        sc.close();
     }
 }

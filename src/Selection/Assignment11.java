@@ -29,11 +29,12 @@ public class Assignment11 {
                 System.out.println("Three");
                 break;
             case 4:
-                System.out.println("Four");
+                System.out.println("true");
                 break;
             default:
                 System.out.println("wrong");
         }
+        sc.close();
     }
 }
 

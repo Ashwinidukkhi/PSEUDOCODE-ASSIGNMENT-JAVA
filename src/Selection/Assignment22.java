@@ -37,5 +37,6 @@ public class Assignment22 {
     } else {
         System.out.println("Not Palindrome");
     }
+    sc.close();
 }
 }

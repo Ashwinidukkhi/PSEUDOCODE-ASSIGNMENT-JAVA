@@ -21,5 +21,6 @@ public class Assignment7 {
         }else{
             System.out.println("no. is odd");
         }
+        sc.close();
     }
 }

@@ -32,6 +32,7 @@ public class Assignment8 {
         else{
                 System.out.println("invalid");
             }
+            sc.close();
         }
     }
 

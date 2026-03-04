@@ -25,5 +25,7 @@ public class Assignment20 {
         i--;
     }
         System.out.println("factorial of: "+fact);
+        sc.close();
     }
 }
+

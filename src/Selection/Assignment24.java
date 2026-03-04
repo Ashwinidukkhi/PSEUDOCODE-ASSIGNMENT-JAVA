@@ -51,5 +51,6 @@ public class Assignment24 {
         } else {
             System.out.println("Not Present");
         }
+        sc.close();
     }
 }

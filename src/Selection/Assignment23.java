@@ -25,5 +25,6 @@ public class Assignment23 {
             num=num/10;
         }
         System.out.println("sum of all digit"+b);
-    }
+         sc.close();
+    } 
 }

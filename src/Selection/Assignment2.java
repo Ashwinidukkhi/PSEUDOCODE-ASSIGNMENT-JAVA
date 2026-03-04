@@ -21,5 +21,6 @@ public class Assignment2 {
         }else{
             System.out.println("x is less than 5");
         }
+        sc.close();
     }
 }

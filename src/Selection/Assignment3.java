@@ -46,5 +46,6 @@ public class Assignment3 {
         } else {
             System.out.println("D");
         }
+        sc.close();
     }
 }

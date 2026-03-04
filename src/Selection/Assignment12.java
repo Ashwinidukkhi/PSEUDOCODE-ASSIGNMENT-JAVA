@@ -13,6 +13,6 @@ public class Assignment12 {
         int Sqr;
         Sqr=x*x;
         System.out.println(Sqr);
-
+        sc.close();
     }
 }

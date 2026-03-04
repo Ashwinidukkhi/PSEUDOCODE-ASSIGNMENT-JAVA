@@ -21,5 +21,7 @@ public class Assignment4 {
             System.out.println("num1 is greater");
         else
             System.out.println("num2 is less");
+        sc.close();
     }
+    
 }

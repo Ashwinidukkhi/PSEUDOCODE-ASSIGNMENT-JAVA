@@ -16,6 +16,6 @@ public class Assignment6 {
         if(x>=5){
             System.out.println("x is greater than equal to 5");
         }
-
+   sc.close();
     }
 }

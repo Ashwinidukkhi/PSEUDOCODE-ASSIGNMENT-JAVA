@@ -33,5 +33,6 @@ public class Assignment1 {
         } else {
             System.out.println("origin");
         }
+        sc.close();
     }
 }
