@@ -6,7 +6,7 @@ package Selection;
 //SET sum :=0
 //READ num
 //FOR i:=1 TO num
-//      sum:sum+i
+//      sum:=sum+i
 //END  FOR
 //PRINT sum
 

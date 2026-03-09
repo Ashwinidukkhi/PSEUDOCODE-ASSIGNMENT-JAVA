@@ -4,7 +4,7 @@ package Selection;
 //    DECLARE i:INTEGER
 //    SET i:=1
 //DO
-//    PRINT I
+//    PRINT i
 //  INCREMENT
 // WHILE i<=10
 //END WHILE

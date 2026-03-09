@@ -12,7 +12,7 @@ package Selection;
 //     IF  b==n   THEN
 //          PRINT  "Palindrome"
 //ELSE
-//           PRINT  "Not Palindrome"
+//          PRINT  "Not Palindrome"
 //END IF
 
 

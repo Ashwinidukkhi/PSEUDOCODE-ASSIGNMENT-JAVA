@@ -1,7 +1,7 @@
 package Selection;
 //             {TABLE PRINT USING:WHILE LOOP}
 
-//   DECLARE    i=INTEGER
+//   DECLARE i:INTEGER
 //   DECLARE num:INTEGER
 //   SET i:=1
 //   READ num

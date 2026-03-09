@@ -5,14 +5,14 @@ package Selection;
 //SET b:=6
 //SET c:=4
 //IF  (a>b)    THEN
-//   a:=b
+//    a=b
 //ELSE
-//    b:=a
+//    b=a
 //END IF
 //IF  (c>b) THEN
-//        c:=b
+//    c=b
 //ELSE
-//        b:=c
+//    b=c
 //END IF
 //    PRINT a+b+c
 
