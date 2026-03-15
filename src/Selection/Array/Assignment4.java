@@ -1,15 +1,17 @@
 package Selection.Array;
-//DECLARE x:ARRAY[2][2] OF INTEGER
-//  FOR r:=0 TP 1
-//     FOR c:=0 TO 1
-//       READ x[r][c]
-//     END FOR c
-//  END FOR r
-//  FOR r:=0  TO 1
-//   FOR c:=0 TO 1
-//      PRINT x[r][c]
-//  END FOR c
-//END FOR r
+/**
+DECLARE x:ARRAY[2][2] OF INTEGER
+  FOR r:=0 TP 1
+     FOR c:=0 TO 1
+       READ x[r][c]
+     END FOR c
+  END FOR r
+  FOR r:=0  TO 1
+   FOR c:=0 TO 1
+      PRINT x[r][c]
+  END FOR c
+END FOR r
+ **/
 import java.util.*;
 public class Assignment4 {
     public static void main(String[] args) {

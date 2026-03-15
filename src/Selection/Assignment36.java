@@ -1,18 +1,19 @@
 package Selection;
-//INTEGER p,q,r
-//SET p := 6, q := 4, r := 4
-//
-//r := (r + p) + q
-//
-//IF ((q + p) < (10 - q)) THEN
-//r := 12 + q
-//r := r + r
-//q := (q + 4) + r
-//q := (q + 4) + r
-//END IF
-//
-//PRINT p + q + r
+/**
+INTEGER p,q,r
+SET p := 6, q := 4, r := 4
 
+r := (r + p) + q
+
+IF ((q + p) < (10 - q)) THEN
+r := 12 + q
+r := r + r
+q := (q + 4) + r
+q := (q + 4) + r
+END IF
+
+PRINT p + q + r
+**/
 public class Assignment36 {
     public static void main(String[] args) {
         int p, q, r;

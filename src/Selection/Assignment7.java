@@ -1,14 +1,14 @@
 package Selection;
-//            {EVEN ODD FIND}
+/**                 {EVEN ODD FIND}
 
-//DECLARE x:INTEGER
-//READ x
-//IF  x MOD 2 ==0 THEN
-//       PRINT "no is even"
-//ELSE
-//       PRINT "no is odd"
-//END IF
-
+DECLARE x:INTEGER
+READ x
+IF  x MOD 2 ==0 THEN
+       PRINT "no is even"
+ELSE
+       PRINT "no is odd"
+END IF
+**/
 
 import java.util.*;
 public class Assignment7 {

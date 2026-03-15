@@ -1,6 +1,6 @@
 package Selection;
 
-
+/**
 //DECLARE x:INTEGER
 //   READ x
 //IF x>=5 THEN
@@ -8,7 +8,7 @@ package Selection;
 //ELSE
 //   PRINT "x is less than 5"
 //END IF
-
+**/
 
 import java.util.*;
 public class Assignment2 {

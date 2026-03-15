@@ -1,16 +1,16 @@
 package Selection;
-//     {REVERSE}
+/**   {REVERSE}
 
-//DECLARE num,a,b:INTEGER
-//SET b:=0
-//READ num
-//WHILE num>0
-//      a:=num MOD 10
-//      B:=b*10+a
-//      num:=num/10
-//END WHILE
-//      PRINT b
-
+DECLARE num,a,b:INTEGER
+SET b:=0
+READ num
+WHILE num>0
+      a:=num MOD 10
+      B:=b*10+a
+      num:=num/10
+END WHILE
+      PRINT b
+**/
 
 import java.util.*;
 public class Assignment21 {

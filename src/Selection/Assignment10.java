@@ -1,15 +1,16 @@
 package Selection;
-//        {PASSWORD CHECK}
+/**
+        {PASSWORD CHECK}
 
-//DECLARE uid,pass :STRING
-//READ uid
-//READ pass
-//IF uid =="TIT" AND pass =="TIT" THEN
-//          PRINT  "welcome"
-//ELSE
-//          PRINT "Invalid uid/password"
-//END IF
-
+DECLARE uid,pass :STRING
+READ uid
+READ pass
+IF uid =="TIT" AND pass =="TIT" THEN
+          PRINT  "welcome"
+ELSE
+          PRINT "Invalid uid/password"
+END IF
+ **/
 
 import java.util.*;
 public class Assignment10 {

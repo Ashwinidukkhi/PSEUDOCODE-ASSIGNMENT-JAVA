@@ -1,18 +1,19 @@
 package Selection.Array;
-// { MAXIMUM VALUE FIND}
-//DECLARE a :ARRAY [10] OF INTEGER
-//DECLARE min :INTEGER
-//FOR i:=0 TO 9
-//   READ a[i]
-//END min :=a[0]
-//SET min :=a[0]
-//FOR i:= TO 9
-// IF a[i]<min THEN
-//      min :=a[i]
-// END IF
-//END FOR
-//END FOR
-
+/**
+                                    { MAXIMUM VALUE FIND}
+DECLARE a :ARRAY [10] OF INTEGER
+DECLARE min :INTEGER
+FOR i:=0 TO 9
+   READ a[i]
+END min :=a[0]
+SET min :=a[0]
+FOR i:= TO 9
+ IF a[i]<min THEN
+      min :=a[i]
+ END IF
+END FOR
+END FOR
+**/
 import java.util.*;
 public class Assignment2 {
     public static void main(String[] args) {

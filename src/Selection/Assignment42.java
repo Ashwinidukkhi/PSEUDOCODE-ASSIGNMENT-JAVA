@@ -1,9 +1,10 @@
 package Selection;
-
-//INTEGER p,q,r,s
-//SET p:=4,q:=2,r:=1
-//s:=(p AND q) OR (r+1)
-//PRINT s
+/**
+INTEGER p,q,r,s
+SET p:=4,q:=2,r:=1
+s:=(p AND q) OR (r+1)
+PRINT s
+ **/
 public class Assignment42 {
     public static void main(String[] args) {
         int p,q,r,s;

@@ -1,14 +1,15 @@
 package Selection;
-//             {TABLE PRINT USING:WHILE LOOP}
-
-//   DECLARE i:INTEGER
-//   DECLARE num:INTEGER
-//   SET i:=1
-//   READ num
-//      WHILE i<=10
-//        PRINT num*i
-//        INCREMENT
-//   END WHILE
+/**
+         {TABLE PRINT USING:WHILE LOOP}
+   DECLARE i:INTEGER
+   DECLARE num:INTEGER
+   SET i:=1
+   READ num
+      WHILE i<=10
+        PRINT num*i
+        INCREMENT
+   END WHILE
+ **/
 
 
 import java.util.*;

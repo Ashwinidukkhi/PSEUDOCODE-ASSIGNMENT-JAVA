@@ -1,11 +1,12 @@
 package Selection;
-//INTERGER a,b,c
-//SET b=0,c:=0
-//FOR EACH a FROM 1 TO 5 LOOP
-//  PRINT c
-// b:=b+1
-// c:=c+b
-
+/**
+INTERGER a,b,c
+SET b=0,c:=0
+FOR EACH a FROM 1 TO 5 LOOP
+  PRINT c
+ b:=b+1
+ c:=c+b
+**/
 
 
 public class Assignment29 {

@@ -1,17 +1,19 @@
 package Selection;
-//{ENTER A NUMBER AND A DIGIT}
-//DECLARE num, a, d, cnt : INTEGER
-//SET cnt := 0
-//READ num
-//READ d
-//WHILE num > 0
-//    a := num MOD 10
-//IF a == d THEN
-//    cnt := cnt + 1
-//END IF
-//    num := num / 10
-//END WHILE
-//    PRINT cnt
+/**
+{ENTER A NUMBER AND A DIGIT}
+DECLARE num, a, d, cnt : INTEGER
+SET cnt := 0
+READ num
+READ d
+WHILE num > 0
+    a := num MOD 10
+IF a == d THEN
+    cnt := cnt + 1
+END IF
+    num := num / 10
+END WHILE
+    PRINT cnt
+ **/
 import java.util.*;
 public class Assignment25 {
     public static void main(String[] args) {

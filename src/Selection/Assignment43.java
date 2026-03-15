@@ -1,11 +1,13 @@
 package Selection;
-//INTEGER value,n
-// SET  value:=32,n:=1
-//WHILE value GREATER THAN OR EQUAL TO n LOOP
-//    value <-value >>1
-//END LOOP
-//    PRINT LOOP
-//OPTION:16|32|64|0
+/**
+INTEGER value,n
+ SET  value:=32,n:=1
+WHILE value GREATER THAN OR EQUAL TO n LOOP
+    value <-value >>1
+END LOOP
+    PRINT LOOP
+OPTION:16|32|64|0
+**/
 
 
 public class Assignment43 {

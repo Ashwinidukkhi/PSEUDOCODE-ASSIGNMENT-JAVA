@@ -1,26 +1,26 @@
 package Selection;
-//{i/p:1 2 3 4  |check:2 is present or not }
+/**
+{i/p:1 2 3 4  |check:2 is present or not }
 
-
-//DECLARE num,a,d : INTEGER
-//DECLARE found:BOOLEAN
-//SET found :=FALSE
-//READ num
-//READ d
-//WHILE num>0
-//      a:=num MOD 10
-//      IF a==d THEN
-//            found:=TRUE
-//      BREAK
-//      END IF
-//          num:=num/10
-//END WHILE
-//IF found ==TRUE  THEN
-//        PRINT "Present"
-//ELSE
-//        PRINT "Not Present"
-//END IF
-
+DECLARE num,a,d : INTEGER
+DECLARE found:BOOLEAN
+SET found :=FALSE
+READ num
+READ d
+WHILE num>0
+      a:=num MOD 10
+      IF a==d THEN
+            found:=TRUE
+      BREAK
+      END IF
+          num:=num/10
+END WHILE
+IF found ==TRUE  THEN
+        PRINT "Present"
+ELSE
+        PRINT "Not Present"
+END IF
+**/
 
 import java.util.*;
 public class Assignment24 {

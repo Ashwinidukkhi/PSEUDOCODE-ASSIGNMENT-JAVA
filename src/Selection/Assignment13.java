@@ -1,14 +1,15 @@
 package Selection;
-//       {PRINT 1 TO 10: USING DO-WHILE}
+/**
+{PRINT 1 TO 10: USING DO-WHILE}
 
-//    DECLARE i:INTEGER
-//    SET i:=1
-//DO
-//    PRINT i
-//  INCREMENT
-// WHILE i<=10
-//END WHILE
-
+    DECLARE i:INTEGER
+    SET i:=1
+DO
+    PRINT i
+  INCREMENT
+ WHILE i<=10
+END WHILE
+**/
 
 public class Assignment13 {
     public static void main(String[] args) {

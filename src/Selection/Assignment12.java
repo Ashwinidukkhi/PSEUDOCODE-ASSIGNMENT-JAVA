@@ -1,9 +1,11 @@
 package Selection;
-//         {SQUARE OF NUMBER}
-//DECLARE X:INTEGER
-//DECLARE Sqr:INTEGER
-//Sqr:=x*x
-//PRINT Sqr
+/**
+         {SQUARE OF NUMBER}
+DECLARE X:INTEGER
+DECLARE Sqr:INTEGER
+Sqr:=x*x
+PRINT Sqr
+ **/
 import java.util.*;
 public class Assignment12 {
     public static void main(String[] args) {

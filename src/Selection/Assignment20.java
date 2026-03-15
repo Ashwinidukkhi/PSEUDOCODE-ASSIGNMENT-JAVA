@@ -1,16 +1,17 @@
 package Selection;
-//                     {FACTORIAL}
+/**
+               {FACTORIAL}
 
-//DECLARE i,num,fact:INTEGER
-//READ num
-//SET fact:=1
-//SET i=num
-//WHILE i>0
-//      fact:=fact*i
-//      DECREMENT
-//END WHILE
-//PRINT fact
-
+DECLARE i,num,fact:INTEGER
+READ num
+SET fact:=1
+SET i=num
+WHILE i>0
+      fact:=fact*i
+      DECREMENT
+END WHILE
+PRINT fact
+**/
 
 import java.util.*;
 public class Assignment20 {

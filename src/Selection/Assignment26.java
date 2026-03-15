@@ -1,16 +1,17 @@
 package Selection;
-//{ ARMSTRONG NUMBER}
+/**
+           { ARMSTRONG NUMBER}
+DECLARE num, a, b, n : INTEGER
+SET b := 0
+READ num
+n := num
 
-//DECLARE num, a, b, n : INTEGER
-//SET b := 0
-//READ num
-//n := num
-//
-//WHILE num > 0
-//a := num MOD 10
-//b := b + a*a*a
-//num := num / 10
-//END WHILE
+WHILE num > 0
+a := num MOD 10
+b := b + a*a*a
+num := num / 10
+END WHILE
+ **/
 import java.util.*;
 public class Assignment26 {
     public static void main(String[] args) {

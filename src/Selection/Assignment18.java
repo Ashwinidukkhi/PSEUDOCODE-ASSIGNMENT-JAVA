@@ -1,14 +1,15 @@
 package Selection;
-//          {SUM OF SQUARE}
+/**
+     {SUM OF SQUARE}
 
-//DECLARE num,sum:INTEGER
-//SET sum:=0
-//READ num
-//   FOR i:=1 TO num
-//        sum :=sum+i*i
-//   END FOR
-//PRINT sum
-
+DECLARE num,sum:INTEGER
+SET sum:=0
+READ num
+   FOR i:=1 TO num
+        sum :=sum+i*i
+   END FOR
+PRINT sum
+**/
 
 import java.util.*;
 public class Assignment18 {

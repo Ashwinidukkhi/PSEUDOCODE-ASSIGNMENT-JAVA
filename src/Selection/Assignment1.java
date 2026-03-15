@@ -1,19 +1,19 @@
 package Selection;
-
-//DECLARE x,y:INTEGER
-//READ x,y
-//IF x>0  AND   THEN
-//     PRINT "find"
-//ELSE IF  x<0 AND y>0 THEN
-//     PRINT "second"
-//ELSE IF x<0 AND y<0  THEN
-//     PRINT  "Third"
-//ELSE  IF   x>0 AND y<0 THEN
-//     PRINT  "Fourth"
-//ELSE
-//     PRINT "Origin"
-//END IF
-
+/**
+DECLARE x,y:INTEGER
+READ x,y
+IF x>0  AND   THEN
+     PRINT "find"
+ELSE IF  x<0 AND y>0 THEN
+     PRINT "second"
+ELSE IF x<0 AND y<0  THEN
+     PRINT  "Third"
+ELSE  IF   x>0 AND y<0 THEN
+     PRINT  "Fourth"
+ELSE
+     PRINT "Origin"
+END IF
+**/
 
 import java.util.*;
 public class Assignment1 {

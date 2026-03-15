@@ -1,25 +1,25 @@
 package Selection;
-//     {MARK GRADING ACCORDING PERCENT}
+/**   {MARK GRADING ACCORDING PERCENT}
 
-//DECLARE cd,cn,dbms,ml:INTEGER
-//DECLARE per:REAL
-//  per:=(cd+cn+dbms+pm+ml)/5
-//IF per>=90
-//     PRINT "A+"
-//ELSE IF per>=80
-//     PRINT "A"
-//ELSE IF per>=70
-//     PRINT  "B+"
-//ELSE IF per >=70
-//     PRINT "B"
-//ELSE IF per >=60
-//     PRINT "C+"
-//ELSE IF per >=50
-//     PRINT "C"
-//ELSE
-//     PRINT "D"
-//END IF
-
+DECLARE cd,cn,dbms,ml:INTEGER
+DECLARE per:REAL
+  per:=(cd+cn+dbms+pm+ml)/5
+IF per>=90
+     PRINT "A+"
+ELSE IF per>=80
+     PRINT "A"
+ELSE IF per>=70
+     PRINT  "B+"
+ELSE IF per >=70
+     PRINT "B"
+ELSE IF per >=60
+     PRINT "C+"
+ELSE IF per >=50
+     PRINT "C"
+ELSE
+     PRINT "D"
+END IF
+**/
 import java.util.*;
 public class Assignment3 {
     public static void main(String[] args) {

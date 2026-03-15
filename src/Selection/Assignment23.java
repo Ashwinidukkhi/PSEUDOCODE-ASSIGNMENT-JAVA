@@ -1,15 +1,16 @@
 package Selection;
-//            {SUM OF ALL DIGIT}
-
-//DECLARE num ,a,b:INTEGER
-//SET b:=0
-//READ num
-//  WHILE num>0
-//      a:=num MOD 10
-//      b:=b+a
-//      num:=num/10
-//END WHILE
-//PRINT b
+/**
+            {SUM OF ALL DIGIT}
+DECLARE num ,a,b:INTEGER
+SET b:=0
+READ num
+  WHILE num>0
+      a:=num MOD 10
+      b:=b+a
+      num:=num/10
+END WHILE
+PRINT b
+ **/
 
 
 import java.util.*;

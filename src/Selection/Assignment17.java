@@ -1,15 +1,17 @@
 package Selection;
-//            {SERIES SUM}
+/**
 
-//DECLARE num :INTEGER
-//DECLARE sum :INTEGER
-//SET sum :=0
-//READ num
-//FOR i:=1 TO num
-//      sum:=sum+i
-//END  FOR
-//PRINT sum
+{SERIES SUM}
 
+DECLARE num :INTEGER
+DECLARE sum :INTEGER
+SET sum :=0
+READ num
+FOR i:=1 TO num
+      sum:=sum+i
+END  FOR
+PRINT sum
+**/
 
 import java.util.*;
 public class Assignment17 {

@@ -1,16 +1,16 @@
 package Selection;
-
-//DECLARE  x:INTEGER
-//READ x
-//CASE OF x
-//    1:PRINT "One"
-//    2:PRINT "Two"
-//    3:PRINT "Three"
-//    4:PRINT "Four"
-//OTHERWISE
-//     1:PRINT "wrong"
-//END CASE
-
+/**
+DECLARE  x:INTEGER
+READ x
+CASE OF x
+    1:PRINT "One"
+    2:PRINT "Two"
+    3:PRINT "Three"
+    4:PRINT "Four"
+OTHERWISE
+     1:PRINT "wrong"
+END CASE
+**/
 
 import java.util.*;
 public class Assignment11 {

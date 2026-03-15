@@ -1,20 +1,21 @@
 package Selection;
-
-//DECLARE a,b,c:INTEGER
-//SET a:=8
-//SET b:=6
-//SET c:=4
-//IF  (a>b)    THEN
-//    a=b
-//ELSE
-//    b=a
-//END IF
-//IF  (c>b) THEN
-//    c=b
-//ELSE
-//    b=c
-//END IF
-//    PRINT a+b+c
+/**
+DECLARE a,b,c:INTEGER
+SET a:=8
+SET b:=6
+SET c:=4
+IF  (a>b)    THEN
+    a=b
+ELSE
+    b=a
+END IF
+IF  (c>b) THEN
+    c=b
+ELSE
+    b=c
+END IF
+    PRINT a+b+c
+ **/
 
 public class Assignment19 {
     public static void main(String[] args) {

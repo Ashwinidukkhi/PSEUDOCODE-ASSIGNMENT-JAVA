@@ -1,14 +1,14 @@
 package Selection;
 
-
-//DECLARE x:INTEGER
-//READ x
-//IF x>0
-//    PRINT "number is positve"
-//ELSE
-//    PRINT "number is negative"
-//END IF
-
+/**
+DECLARE x:INTEGER
+READ x
+IF x>0
+    PRINT "number is positve"
+ELSE
+    PRINT "number is negative"
+END IF
+**/
 
 import java.util.*;
 public class Assignment5 {

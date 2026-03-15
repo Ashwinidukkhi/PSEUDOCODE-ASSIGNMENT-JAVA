@@ -1,10 +1,12 @@
 package Selection;
-//    {TABLE PRINT: USING FOR LOOP}
+/**
+{TABLE PRINT: USING FOR LOOP}
 //DECLARE x:INTEGER
 //READ x
 //FOR i:=1 TO 10 STEP1
 //        PRINT x*i
 //END FOR
+ **/
 
 
 import java.util.*;
